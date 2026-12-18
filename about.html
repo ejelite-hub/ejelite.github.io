@@ -1,1 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About | E&J Elite Property Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand">
+        <div class="logo-mark">EJ</div>
+        <div class="brand-text">
+          <span>E&J Elite</span>
+          <span>Property Services</span>
+        </div>
+      </div>
+      <div class="tagline">Shiny. Precise. Elite Finish.</div>
+      <nav>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="estimate.html" class="nav-link">Estimate</a>
+          <a href="about.html" class="nav-link active">About</a>
+        </div>
+      </nav>
+    </header>
 
+    <section>
+      <h1 class="section-title">About E&J Elite</h1>
+      <p class="section-subtitle">
+        E&J Elite Property Services helps Georgia homeowners and property owners keep their
+        properties tight, clean, and ready — for guests, for tenants, or for resale.
+      </p>
+      <p class="section-subtitle">
+        We work priority-first: protect the structure and stop water problems, preserve what
+        prevents future damage, then polish the finish. Every estimate is itemized, so you
+        know exactly what must be done now and what can wait.
+      </p>
+      <div class="cta-row" style="margin-top:16px;">
+        <a href="estimate.html" class="btn-primary">Request an estimate</a>
+        <a href="services.html" class="btn-ghost">See services</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> E&J Elite Property Services.</span>
+      <span>Georgia</span>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
